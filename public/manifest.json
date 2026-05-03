@@ -1,0 +1,24 @@
+{
+  "name": "Luxora Hotels",
+  "short_name": "Luxora",
+  "description": "World-class hotel booking platform",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d0d12",
+  "theme_color": "#e4a52a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23e4a52a'/><text y='75' x='18' font-size='65' font-family='serif' font-weight='bold' fill='%230d0d12'>L</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["travel", "lifestyle"],
+  "shortcuts": [
+    { "name": "Hotels", "url": "/hotels", "description": "Browse hotels" },
+    { "name": "My Bookings", "url": "/bookings", "description": "View bookings" },
+    { "name": "Map", "url": "/map", "description": "Explore on map" }
+  ]
+}
